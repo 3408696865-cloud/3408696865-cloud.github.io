@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 上线并绑定正式域名后，建议在「上线前必改清单.md」指引下补上 sitemap 地址，
+# 并把网站提交到百度搜索资源平台 / Bing Webmaster Tools。
